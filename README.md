@@ -129,3 +129,13 @@ This project is a demonstration and is not intended for production identity veri
 - Improved fraud risk scoring.
 - Audit logs and application history.
 - Pagination for large application queues.
+
+  ## Live Demo
+
+**Live Application:** https://selfie-check-ys3h.vercel.app/
+
+**Customer Page:** https://selfie-check-ys3h.vercel.app/customer
+
+**Backend API:** https://selfiecheck-1.onrender.com
+
+**GitHub Repository:** https://github.com/6394981696/SelfieCheck
